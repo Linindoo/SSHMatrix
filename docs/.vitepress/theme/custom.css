@@ -1,0 +1,155 @@
+:root {
+  /* Brand accent: used for primary buttons, links, step rings, badge outlines.
+     Deliberately not used as a large fill surface. */
+  --vp-c-brand-1: #0f766e;
+  --vp-c-brand-2: #0d9488;
+  --vp-c-brand-3: #14b8a6;
+  --vp-c-brand-soft: rgba(13, 148, 136, 0.1);
+
+  --vp-c-bg-soft: #fafafa;
+
+  /* Converged geometry: card 8 / button 6 / badge 999. */
+  --sm-radius-card: 8px;
+  --sm-radius-btn: 6px;
+  --sm-radius-pill: 999px;
+
+  /* Deliberately light shadows; hover lifts one level. */
+  --sm-shadow-rest: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --sm-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.06);
+
+  --sm-section-padding-y: 112px;
+  --sm-gutter: 24px;
+}
+
+.dark {
+  --vp-c-brand-1: #2dd4bf;
+  --vp-c-brand-2: #14b8a6;
+  --vp-c-brand-3: #0d9488;
+  --vp-c-brand-soft: rgba(45, 212, 191, 0.12);
+
+  --vp-c-bg-soft: #0f1216;
+
+  --sm-shadow-rest: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --sm-shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------------------------------------------------------------------------
+   Landing page skeleton. Component-internal selectors (.sm-hero, .sm-feature,
+   .sm-step, .sm-shot ...) live in their own component <style scoped> blocks.
+   --------------------------------------------------------------------------- */
+
+/* Full-bleed wrapper: bands must span the viewport, so width lives on
+   `.sm-section-inner` instead. */
+.sm-landing {
+  width: 100%;
+}
+
+/* One section per band. Alternating bands are painted by `.sm-band`. */
+.sm-section {
+  padding: var(--sm-section-padding-y) var(--sm-gutter);
+}
+
+.sm-band {
+  background: var(--vp-c-bg-soft);
+  border-top: 1px solid var(--vp-c-divider);
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.sm-section-inner {
+  max-width: 1152px;
+  margin: 0 auto;
+}
+
+.sm-section-title {
+  font-size: 36px;
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin: 0 0 12px;
+  text-align: center;
+  color: var(--vp-c-text-1);
+}
+
+.sm-section-subtitle {
+  margin: 0 auto 56px;
+  max-width: 640px;
+  text-align: center;
+  color: var(--vp-c-text-2);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.VPHome {
+  padding-bottom: 0 !important;
+}
+
+.sm-cta {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Bottom CTA reuses `.sm-btn` from Hero.vue; keep the three buttons on one
+   width so the row reads as a set. */
+.sm-cta .sm-btn {
+  align-items: center;
+  justify-content: center;
+  min-width: 168px;
+  padding: 12px 32px;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  :root {
+    --sm-section-padding-y: 72px;
+    --sm-gutter: 20px;
+  }
+
+  .sm-section-title {
+    font-size: 28px;
+  }
+
+  .sm-section-subtitle {
+    margin-bottom: 36px;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Nav bar ordering: stock translations flyout is replaced by LangSwitch.
+   --------------------------------------------------------------------------- */
+
+/* The stock flyout only paints an icon; LangSwitch renders the locale name. */
+.VPNavBarTranslations {
+  display: none !important;
+}
+
+/* Keep LangSwitch where the stock flyout sat: after search, before appearance. */
+.VPNavBar .content-body {
+  display: flex;
+  align-items: center;
+}
+
+.VPNavBar .content-body .VPNavBarSearch {
+  order: 1;
+}
+
+.VPNavBar .content-body .sm-lang {
+  order: 2;
+}
+
+.VPNavBar .content-body .VPNavBarAppearance {
+  order: 3;
+}
+
+.VPNavBar .content-body .VPSocialLinks {
+  order: 4;
+}
+
+.VPNavBar .content-body .VPNavBarExtra {
+  order: 5;
+}
+
+.VPNavBar .content-body .VPNavBarHamburger {
+  order: 6;
+}
