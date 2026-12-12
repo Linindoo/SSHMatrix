@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SSHMatrix logo">
+  <defs>
+    <linearGradient id="smGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14b8a6"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#smGrad)"/>
+  <rect x="10" y="12" width="44" height="34" rx="5" fill="#0b1620" fill-opacity="0.92"/>
+  <path d="M18 23l7 6-7 6" fill="none" stroke="#2dd4bf" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M29 35h9" fill="none" stroke="#e2e8f0" stroke-width="3.2" stroke-linecap="round"/>
+  <g fill="#7dd3fc">
+    <rect x="18" y="51" width="7" height="4" rx="1.4"/>
+    <rect x="29" y="51" width="7" height="4" rx="1.4"/>
+    <rect x="40" y="51" width="7" height="4" rx="1.4"/>
+  </g>
+</svg>
