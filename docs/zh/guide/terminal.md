@@ -1,3 +1,15 @@
+---
+title: IDE 内置 SSH 终端 — SSHMatrix
+description: '在 IntelliJ IDEA 内运行完整 PTY 的 SSH 终端——支持 ANSI 色彩与 vim、htop 等 TUI 程序，窗口缩放同步、按连接配置编码、断线重连与可搜索的命令历史。'
+head:
+  - - meta
+    - name: keywords
+      content: IDEA SSH 终端, IntelliJ IDEA 内置终端 SSH, 远程终端插件, 命令历史
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"SSHMatrix 终端支持 vim、htop 等全屏程序吗？","acceptedAnswer":{"@type":"Answer","text":"支持。终端基于远程真实 PTY，vim、top、htop、less 等交互式程序的行为与独立 SSH 客户端一致，并支持 ANSI 与 256 色输出。"}},{"@type":"Question","name":"同一台主机能开多个 Shell 吗？","acceptedAnswer":{"@type":"Answer","text":"可以。每个终端标签页在连接上持有独立的 SSH 通道，多个标签页即同一主机上的多个独立 Shell。"}},{"@type":"Question","name":"连接断开后终端标签页会保留吗？","acceptedAnswer":{"@type":"Answer","text":"不会保留。断线后需点击「重新连接」重建会话，再打开新的标签页。"}}]}'
+---
+
 # 终端
 
 终端是嵌入 IDE 的、基于真实 PTY 的 SSH Shell。需要真实终端的交互式程序——`vim`、`top`、`htop`、`less`——其行为与独立 SSH 客户端完全一致。

@@ -1,3 +1,15 @@
+---
+title: 快捷指令 — SSHMatrix
+description: '用 %{name}% 占位符定义一次带参数的 Shell 指令，发送前预览、批量在多台 SSH 会话上执行，并保留执行历史便于复盘。'
+head:
+  - - meta
+    - name: keywords
+      content: SSH 批量执行命令, 参数化命令模版, 多服务器执行命令, 命令历史
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"快捷指令的参数怎么写？","acceptedAnswer":{"@type":"Answer","text":"使用 %{name}% 语法内联声明，例如 cd %{path}% && tail -n %{lines}% app.log。执行时插件会识别 path 与 lines 并逐个提示填写取值。"}},{"@type":"Question","name":"一条指令能同时在多台服务器上执行吗？","acceptedAnswer":{"@type":"Answer","text":"可以。快捷指令支持一次在多个会话上执行，并汇总各会话结果，便于快速定位失败的主机。"}},{"@type":"Question","name":"命令没有输出时显示什么？","acceptedAnswer":{"@type":"Answer","text":"结果显示「无响应」，而不是空白结果。"}}]}'
+---
+
 # 快捷指令
 
 快捷指令是可保存、可带参数的 Shell 命令，按需执行。它省去了在每台服务器上重复敲同一串命令的麻烦。

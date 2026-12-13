@@ -1,3 +1,15 @@
+---
+title: SFTP File Manager — SSHMatrix
+description: 'Browse remote directories over SFTP, upload and download files and whole directory trees in batches, edit remote files directly in the IDE editor, and auto-follow the terminal working directory.'
+head:
+  - - meta
+    - name: keywords
+      content: SFTP client for IntelliJ IDEA, edit remote files in IDE, SFTP upload download plugin, remote file browser
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I edit a remote file without downloading it first?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open the file in the IDE editor, then Save writes the buffer back to the remote host over SFTP. Sync From Server re-downloads the remote content and Save As keeps a local copy."}},{"@type":"Question","name":"What if the server does not support SFTP?","acceptedAnswer":{"@type":"Answer","text":"The SFTP panel reports SFTP Is Unsupported instead of showing a file list, because the remote server must run an SFTP subsystem."}},{"@type":"Question","name":"Can the SFTP panel follow the terminal directory?","acceptedAnswer":{"@type":"Answer","text":"Yes. Enable Sftp Auto-Follow and changing directories in the shell moves the file browser to the same remote location."}}]}'
+---
+
 # SFTP File Manager
 
 The SFTP panel browses the remote filesystem over the same SSH session as your terminal. Upload, download, edit, and delete files without a separate FTP client.

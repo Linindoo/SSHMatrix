@@ -1,3 +1,15 @@
+---
+title: SFTP 文件管理 — SSHMatrix
+description: '通过 SFTP 浏览远程目录、批量上传下载文件与整棵目录树、在 IDE 编辑器内直接编辑远程文件，并让面板自动跟随终端工作目录。'
+head:
+  - - meta
+    - name: keywords
+      content: IDEA SFTP 插件, 直接编辑远程文件, SFTP 上传下载, 远程文件浏览
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"可以不下载就编辑远程文件吗？","acceptedAnswer":{"@type":"Answer","text":"可以。在 IDE 编辑器中打开远程文件后，「保存」会通过 SFTP 写回远程主机；「从服务器同步」会重新拉取远程内容，「另存为」则只保存本地副本。"}},{"@type":"Question","name":"服务器不支持 SFTP 时会怎样？","acceptedAnswer":{"@type":"Answer","text":"面板会提示当前服务端不支持 SFTP 协议，而不是显示文件列表，因为远程服务端必须启用 SFTP 子系统。"}},{"@type":"Question","name":"SFTP 面板能跟随终端目录吗？","acceptedAnswer":{"@type":"Answer","text":"可以。开启「目录联动」后，Shell 中切换目录时文件浏览器会跟随到同一位置。"}}]}'
+---
+
 # 文件管理
 
 SFTP 面板通过与你终端相同的 SSH 会话浏览远程文件系统。无需额外的 FTP 客户端即可上传、下载、编辑与删除文件。

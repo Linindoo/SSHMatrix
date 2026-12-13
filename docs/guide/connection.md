@@ -1,3 +1,15 @@
+---
+title: SSH Connection Setup — SSHMatrix
+description: 'Create SSH connection records in the IDE with password or key-pair authentication, test them before saving, tune host key, KEX, cipher and MAC algorithms, and organize hosts into groups.'
+head:
+  - - meta
+    - name: keywords
+      content: SSH connection setup, SSH key pair authentication, JetBrains SSH host configuration, SSH signature algorithm
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which authentication methods does SSHMatrix support?","acceptedAnswer":{"@type":"Answer","text":"Password and key pair. A private key can be supplied as a file path or as pasted key content, and passphrase-protected keys have a dedicated passphrase field."}},{"@type":"Question","name":"What port does an SSHMatrix connection use by default?","acceptedAnswer":{"@type":"Answer","text":"Port 22. The port field can be changed per connection."}},{"@type":"Question","name":"A server rejects modern algorithms. Can SSHMatrix still connect?","acceptedAnswer":{"@type":"Answer","text":"Yes. Open Advance configuration and reorder or append older signature, key exchange, cipher, or MAC algorithms instead of switching to a different client."}}]}'
+---
+
 # SSH Connection
 
 A connection record describes how to reach one host. Once created, it backs every feature in the plugin — terminal, SFTP, tunnels, and the container panel all reuse the same session.

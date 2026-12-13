@@ -56,7 +56,9 @@ function hrefFor(target: LocaleInfo & { key: string }) {
     .replace(/\.md$/, '')
 
   const targetPrefix = target.key === 'root' ? '' : `${target.key}/`
-  const path = `${targetPrefix}${rest}`
+  // `cleanUrls` is off, so a doc page is served as `guide/sftp.html`; only the
+  // landing pages (already stripped to an empty rest) end in a slash.
+  const path = rest ? `${targetPrefix}${rest}.html` : `${targetPrefix}`
   return `${base}/${path}`
 }
 </script>

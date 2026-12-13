@@ -1,3 +1,15 @@
+---
+title: SSH Tunnels & Port Forwarding — SSHMatrix
+description: 'Set up local-to-remote, remote-to-local, and dynamic SOCKS port forwarding over one SSH session, save the shapes as reusable tunnel templates, and troubleshoot port conflicts.'
+head:
+  - - meta
+    - name: keywords
+      content: SSH tunnel, port forwarding, local remote dynamic SOCKS, SSH tunnel template, database tunnel JetBrains
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which port forwarding modes are supported?","acceptedAnswer":{"@type":"Answer","text":"Three: local to remote (forward a local port to a port on the remote network), remote to local (forward a remote port back to your machine), and dynamic (a local SOCKS proxy)."}},{"@type":"Question","name":"Can tunnel settings be reused across hosts?","acceptedAnswer":{"@type":"Answer","text":"Yes. Save frequently used shapes as templates. A template captures the forwarding type and endpoints but not the SSH host, so it can be applied to any connection."}},{"@type":"Question","name":"Why does a tunnel report address already in use?","acceptedAnswer":{"@type":"Answer","text":"Another process already holds the local port. Pick a different local port for the tunnel."}},{"@type":"Question","name":"Do tunnels survive a reconnect?","acceptedAnswer":{"@type":"Answer","text":"No. A tunnel exists only while its SSH session is alive, so tunnels must be restarted after the session is reconnected."}}]}'
+---
+
 # Tunnels & Port Forwarding
 
 SSH tunnels forward network ports through your SSH session. They let you reach a database, an internal web service, or a private API as if it were listening on localhost.

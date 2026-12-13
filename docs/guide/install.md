@@ -1,3 +1,15 @@
+---
+title: Install the Plugin — SSHMatrix
+description: 'How to install the SSHMatrix SSH client plugin in IntelliJ IDEA 2024.1 or newer from the JetBrains Marketplace, activate the license, and find the tool window.'
+head:
+  - - meta
+    - name: keywords
+      content: install SSHMatrix, JetBrains Marketplace SSH plugin, IntelliJ IDEA SSH plugin install
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which IDE versions does SSHMatrix support?","acceptedAnswer":{"@type":"Answer","text":"IntelliJ IDEA 2024.1 (build 241) and newer, plus other JetBrains IDEs built on the same platform. Java is bundled with the IDE, so no separate JDK is required."}},{"@type":"Question","name":"Where is the SSHMatrix tool window?","acceptedAnswer":{"@type":"Answer","text":"After restarting the IDE, the SSHMatrix tool window appears on the right edge. If it is hidden, open it from View → Tool Windows → SSHMatrix."}},{"@type":"Question","name":"Is SSHMatrix free?","acceptedAnswer":{"@type":"Answer","text":"SSHMatrix is a paid plugin with a free trial. A license is purchased from the JetBrains Marketplace and activated under Settings → Plugins → SSHMatrix."}}]}'
+---
+
 # Installation
 
 SSHMatrix is distributed through the JetBrains Marketplace and works in IntelliJ IDEA 2024.1 (build 241) and newer.

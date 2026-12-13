@@ -1,3 +1,15 @@
+---
+title: Quick Commands — SSHMatrix
+description: 'Define parameterized shell commands once with %{name}% placeholders, preview them before sending, run them across many SSH sessions in one batch, and review the execution history.'
+head:
+  - - meta
+    - name: keywords
+      content: reusable SSH commands, parameterized command template, batch run command on multiple servers, SSH command history
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do parameters work in a quick command?","acceptedAnswer":{"@type":"Answer","text":"Declare them inline with the %{name}% syntax, for example cd %{path}% && tail -n %{lines}% app.log. The plugin detects path and lines and prompts for a value for each before execution."}},{"@type":"Question","name":"Can one command run on several servers at once?","acceptedAnswer":{"@type":"Answer","text":"Yes. A quick command can be executed across several sessions in one operation, and the outcome per session is summarized so failing hosts are easy to spot."}},{"@type":"Question","name":"What happens when a command produces no output?","acceptedAnswer":{"@type":"Answer","text":"The result reports No Response rather than an empty result."}}]}'
+---
+
 # Quick Commands
 
 Quick commands are saved, parameterized shell commands you run on demand. They remove the repetition of typing the same multi-step commands on every server.

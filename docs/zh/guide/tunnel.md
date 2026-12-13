@@ -1,3 +1,15 @@
+---
+title: SSH 隧道与端口转发 — SSHMatrix
+description: '复用同一个 SSH 会话配置本地到远程、远程到本地与动态 SOCKS 三种端口转发，保存为可复用模版，并排查端口占用等常见问题。'
+head:
+  - - meta
+    - name: keywords
+      content: SSH 隧道, 端口转发, 本地转发 远程转发 动态 SOCKS, 数据库隧道
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"支持哪几种端口转发模式？","acceptedAnswer":{"@type":"Answer","text":"三种：本地到远程（把本地端口转发到远程网络中的端口）、远程到本地（把远程端口转发回本机）、动态 SOCKS（本地 SOCKS 代理）。"}},{"@type":"Question","name":"隧道配置能跨主机复用吗？","acceptedAnswer":{"@type":"Answer","text":"可以。常用的隧道形态可保存为模版，模版只记录转发类型与端点、不包含 SSH 主机，因此能套用到任意连接。"}},{"@type":"Question","name":"提示端口已被占用怎么办？","acceptedAnswer":{"@type":"Answer","text":"说明本地端口已被其他进程占用，换一个本地端口即可。"}},{"@type":"Question","name":"重新连接会话后隧道还在吗？","acceptedAnswer":{"@type":"Answer","text":"不在。隧道只在 SSH 会话存活期间存在，会话重连后需要重新启动所需的隧道。"}}]}'
+---
+
 # 安全隧道与端口转发
 
 SSH 隧道通过你的 SSH 会话转发网络端口，让你可以像访问本地服务一样访问数据库、内网 Web 服务或私有 API。

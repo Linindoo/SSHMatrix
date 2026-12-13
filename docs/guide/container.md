@@ -1,3 +1,15 @@
+---
+title: Docker & Podman Container Control — SSHMatrix
+description: 'List, start, stop, and remove Docker and Podman containers on the SSH host, stream and follow container logs, and open an exec or attach shell from inside the IDE.'
+head:
+  - - meta
+    - name: keywords
+      content: Docker container management in IDE, Podman plugin, IntelliJ Docker log viewer, docker exec terminal
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are Docker and Podman both supported?","acceptedAnswer":{"@type":"Answer","text":"Yes. Both runtimes are detected automatically on the SSH host, and whichever is installed appears as a node in the container tree."}},{"@type":"Question","name":"Why does the container panel show no runtimes?","acceptedAnswer":{"@type":"Answer","text":"Docker or Podman must be on the PATH of the SSH user shell. Run docker ps or podman ps in the terminal first to confirm the command works."}},{"@type":"Question","name":"How does the log viewer behave?","acceptedAnswer":{"@type":"Answer","text":"Tail sets the initial line count, 100 by default and between 1 and 10000. The viewer follows the log automatically and renders stdout and stderr in different colors."}},{"@type":"Question","name":"Can I get an interactive shell inside a container?","acceptedAnswer":{"@type":"Answer","text":"Yes. Exec Terminal runs docker exec -it or podman exec with a switchable /bin/sh or /bin/bash. An attach mode is also available for containers started with -it."}}]}'
+---
+
 # Container Management
 
 The container panel controls Docker and Podman on the SSH host, using the same session as your terminal. Both runtimes are detected automatically; whichever is installed appears as a node in the tree.

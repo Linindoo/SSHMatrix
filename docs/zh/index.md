@@ -1,6 +1,12 @@
 ---
 layout: page
 sidebar: false
+title: SSHMatrix — IDEA 上的 SSH 客户端、SFTP 与隧道插件
+description: SSHMatrix 把 SSH 终端、SFTP 文件管理、SSH 隧道与端口转发、Docker/Podman 容器管理集成进 IntelliJ IDEA 及 JetBrains 系列 IDE，通过 JetBrains Marketplace 安装。
+head:
+  - - meta
+    - name: keywords
+      content: IDEA SSH 插件, IntelliJ IDEA SSH 客户端, JetBrains SFTP 插件, SSH 隧道 端口转发, Docker 容器管理插件, 远程开发
 ---
 
 <Hero

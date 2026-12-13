@@ -1,3 +1,15 @@
+---
+title: SSH 连接配置 — SSHMatrix
+description: '在 IDE 中创建 SSH 连接记录，支持密码或密钥对认证、保存前测试连接、调整主机密钥与 KEX/Cipher/MAC 算法，并按分组管理主机。'
+head:
+  - - meta
+    - name: keywords
+      content: SSH 连接配置, SSH 密钥对认证, IDEA SSH 主机配置, SSH 算法配置
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"SSHMatrix 支持哪些认证方式？","acceptedAnswer":{"@type":"Answer","text":"支持密码与密钥对两种方式。私钥可以填写文件路径或直接粘贴密钥内容，带口令的私钥有专门的口令输入框。"}},{"@type":"Question","name":"SSHMatrix 连接默认端口是多少？","acceptedAnswer":{"@type":"Answer","text":"默认端口为 22，可在连接表单中按需修改。"}},{"@type":"Question","name":"服务器不支持现代算法还能连接吗？","acceptedAnswer":{"@type":"Answer","text":"可以。在「扩展配置」中调整或追加较旧的签名、密钥交换、加密与 MAC 算法即可，无需更换客户端。"}}]}'
+---
+
 # SSH 连接
 
 一条连接记录描述如何访问一台主机。创建后，插件中的所有功能——终端、SFTP、隧道、容器面板——都复用同一个会话。

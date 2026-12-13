@@ -1,6 +1,12 @@
 ---
 layout: page
 sidebar: false
+title: SSHMatrix — SSH Client, SFTP & Tunnels for IntelliJ IDEA
+description: SSHMatrix brings an SSH terminal, SFTP file manager, SSH tunnels and port forwarding, and Docker/Podman container control into IntelliJ IDEA and other JetBrains IDEs. Installed from the JetBrains Marketplace.
+head:
+  - - meta
+    - name: keywords
+      content: SSH client for IntelliJ IDEA, JetBrains SSH plugin, SFTP client plugin, SSH tunnel port forwarding, Docker Podman plugin, remote development IDE
 ---
 
 <Hero

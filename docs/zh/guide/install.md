@@ -1,3 +1,15 @@
+---
+title: 插件安装 — SSHMatrix
+description: '在 IntelliJ IDEA 2024.1 及以上版本中通过 JetBrains Marketplace 安装 SSHMatrix SSH 插件，激活授权并找到工具窗口。'
+head:
+  - - meta
+    - name: keywords
+      content: SSHMatrix 安装, IDEA 插件安装, JetBrains Marketplace SSH 插件
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"SSHMatrix 支持哪些 IDE 版本？","acceptedAnswer":{"@type":"Answer","text":"支持 IntelliJ IDEA 2024.1（build 241）及更高版本，以及基于同一平台的其他 JetBrains IDE。Java 随 IDE 自带，无需单独安装 JDK。"}},{"@type":"Question","name":"SSHMatrix 工具窗口在哪里？","acceptedAnswer":{"@type":"Answer","text":"重启 IDE 后，SSHMatrix 工具窗口会出现在 IDE 右侧。若未显示，可通过「视图 → 工具窗口 → SSHMatrix」打开。"}},{"@type":"Question","name":"SSHMatrix 是否免费？","acceptedAnswer":{"@type":"Answer","text":"SSHMatrix 为付费插件，提供免费试用。授权可在 JetBrains Marketplace 购买，并在「设置 → 插件 → SSHMatrix」中激活。"}}]}'
+---
+
 # 安装
 
 SSHMatrix 通过 JetBrains Marketplace 分发，支持 IntelliJ IDEA 2024.1（build 241）及以上版本。

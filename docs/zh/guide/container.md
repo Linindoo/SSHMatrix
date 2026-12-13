@@ -1,3 +1,15 @@
+---
+title: Docker 与 Podman 容器管理 — SSHMatrix
+description: '在 SSH 主机上列出、启停、删除 Docker 与 Podman 容器，实时跟随日志输出，并在 IDE 内直接打开 exec 或 attach 容器终端。'
+head:
+  - - meta
+    - name: keywords
+      content: IDEA Docker 容器管理, Podman 插件, 容器日志查看, docker exec 终端
+  - - script
+    - type: application/ld+json
+    - '{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Docker 和 Podman 都支持吗？","acceptedAnswer":{"@type":"Answer","text":"都支持。两种运行时会在 SSH 主机上自动探测，安装了哪个就会在容器树中显示对应节点。"}},{"@type":"Question","name":"容器面板没有显示任何运行时的原因？","acceptedAnswer":{"@type":"Answer","text":"Docker 或 Podman 必须位于 SSH 用户 Shell 的 PATH 中。可先在终端执行 docker ps 或 podman ps 确认命令可用。"}},{"@type":"Question","name":"日志查看器如何工作？","acceptedAnswer":{"@type":"Answer","text":"Tail 设定初始加载行数，默认 100，可设 1 到 10000。查看器会自动跟随日志，标准输出与标准错误以不同颜色区分。"}},{"@type":"Question","name":"能进入容器打开交互式 Shell 吗？","acceptedAnswer":{"@type":"Answer","text":"可以。Exec Terminal 会执行 docker exec -it 或 podman exec，并可在 /bin/sh 与 /bin/bash 之间切换；以 -it 启动的容器还可使用 attach 模式。"}}]}'
+---
+
 # 容器管理
 
 容器面板通过与你终端相同的会话管理 SSH 主机上的 Docker 与 Podman。两种运行时会被自动探测，安装了哪个就会在树中显示对应节点。
